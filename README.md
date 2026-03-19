@@ -46,7 +46,7 @@ I'm a passionate **Computer Science Engineering student** at Lovely Professional
 ## 📈 Coding Profiles
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-vamshikrishna72-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/vamshikrishna72)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamshi%20Krishna-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vamshikrishna72)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vamshi%20Krishna-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kandevamshikrishna/)
 
 ## 🎓 Education & Certifications
 - 🎓 **B.Tech in Computer Science Engineering** - Lovely Professional University
@@ -61,7 +61,7 @@ I'm a passionate **Computer Science Engineering student** at Lovely Professional
 - Contributing to open-source projects
 
 ## 📫 How to Reach Me
-- 💼 [LinkedIn](https://linkedin.com/in/vamshikrishna72)
+- 💼 [LinkedIn](https://www.linkedin.com/in/kandevamshikrishna/)
 - 🐱 [GitHub](https://github.com/vamshikrishna72)
 - 📧 Feel free to reach out for collaboration on AI/ML projects!
 
